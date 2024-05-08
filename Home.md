@@ -8,5 +8,6 @@ The display will be positioned at the head of the pinball machine and pass infor
 
 We used an arduino uno microcontroller clone to process the information from the game and display it to the screen. 6 Digital pins are used for the LCD and 4 are used for the various tripwire sensors receivers. 
 
+### Schematic
 The following image shows how the LCD is wired to the arduino
 ![image](https://github.com/om-campbell/484_Individual_Pinball_Project/assets/95777461/cbff060f-14b7-400d-baf6-167614743469)
