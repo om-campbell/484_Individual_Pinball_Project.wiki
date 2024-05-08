@@ -11,3 +11,6 @@ We used an arduino uno microcontroller clone to process the information from the
 ### Schematic
 The following image shows how the LCD is wired to the arduino
 ![image](https://github.com/om-campbell/484_Individual_Pinball_Project/assets/95777461/cbff060f-14b7-400d-baf6-167614743469)
+
+## References
+https://www.waveshare.com/wiki/2inch_LCD_Module?Amazon
