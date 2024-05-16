@@ -23,7 +23,7 @@ The following image shows how the LCD is wired to the arduino
 ![image](https://github.com/om-campbell/484_Individual_Pinball_Project/assets/95777461/cbff060f-14b7-400d-baf6-167614743469)
 
 ### Demo
-[https://youtube.com/shorts/967ty7Ltx_s?feature=share]
+(Demo Link)[https://youtube.com/shorts/967ty7Ltx_s?feature=share]
 
 ## References
 https://www.waveshare.com/wiki/2inch_LCD_Module?Amazon
