@@ -29,5 +29,5 @@ The following image shows how the LCD is wired to the arduino
 ### Demo
 https://youtube.com/shorts/967ty7Ltx_s?feature=share
 
-## References
+### References
 https://www.waveshare.com/wiki/2inch_LCD_Module?Amazon
