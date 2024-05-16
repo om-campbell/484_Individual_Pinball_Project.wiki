@@ -3,6 +3,7 @@ Welcome to the 484_Individual_Pinball_Project wiki!
 Here I will discus my part in the pinball project separate from the group.
 
 ## Display 
+![329705283-20d9a2f8-a770-4ea8-940a-2e6816f70a2d](https://github.com/om-campbell/484_Individual_Pinball_Project/assets/95777461/d9ba793c-4653-40a9-b3d3-4355fa83715d)
 
 The display is positioned at the head of the pinball machine and provides information to the player via an LCD. The display is controlled by an arduino which receives information from the various sensors to determine the state of the game including; how many balls are in the field, when a point has been scored, if there is an active multiplier, etc. From the display the player will be able to see what multiplier if any is active, the score, and graphics may possibly be added later on to match our theme. 
 
