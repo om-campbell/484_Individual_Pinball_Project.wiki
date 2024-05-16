@@ -4,7 +4,7 @@ Here I will discus my part in the pinball project separate from the group.
 
 ## Display 
 
-The display will be positioned at the head of the pinball machine and pass information to the player via a LCD. The display is controlled by an arduino which will receive information from the various sensors to determine the state of the game including; how many balls are in the field, when a point has been scored, if there is an active multiplier, etc. From the display the player will be able to see what multiplier if any is active, the score, and graphics may possibly be added later on to match our theme. 
+The display is positioned at the head of the pinball machine and provides information to the player via an LCD. The display is controlled by an arduino which receives information from the various sensors to determine the state of the game including; how many balls are in the field, when a point has been scored, if there is an active multiplier, etc. From the display the player will be able to see what multiplier if any is active, the score, and graphics may possibly be added later on to match our theme. 
 
 LCD INFO
 Interface: SPI
